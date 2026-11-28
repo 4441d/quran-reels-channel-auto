@@ -1,6 +1,6 @@
 {
-  "total_generated": 219,
-  "last_reciter_idx": 9,
+  "total_generated": 220,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2194,6 +2194,16 @@
       "duration": 48.0,
       "video_id": null,
       "date": "2026-11-28 12:27:17"
+    },
+    {
+      "surah": 73,
+      "surah_name": "المزمل",
+      "start_ayah": 8,
+      "end_ayah": 14,
+      "reciter": "ياسر الدوسري",
+      "duration": 51.9,
+      "video_id": null,
+      "date": "2026-11-28 18:04:28"
     }
   ]
 }
