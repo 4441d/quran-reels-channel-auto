@@ -1,6 +1,6 @@
 {
-  "total_generated": 223,
-  "last_reciter_idx": 13,
+  "total_generated": 224,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2234,6 +2234,16 @@
       "duration": 22.0,
       "video_id": null,
       "date": "2026-11-29 12:26:57"
+    },
+    {
+      "surah": 81,
+      "surah_name": "التكوير",
+      "start_ayah": 22,
+      "end_ayah": 29,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 45.8,
+      "video_id": null,
+      "date": "2026-11-29 18:06:20"
     }
   ]
 }
