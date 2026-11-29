@@ -1,6 +1,6 @@
 {
-  "total_generated": 222,
-  "last_reciter_idx": 12,
+  "total_generated": 223,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2224,6 +2224,16 @@
       "duration": 55.8,
       "video_id": null,
       "date": "2026-11-29 06:33:01"
+    },
+    {
+      "surah": 106,
+      "surah_name": "قريش",
+      "start_ayah": 1,
+      "end_ayah": 4,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 22.0,
+      "video_id": null,
+      "date": "2026-11-29 12:26:57"
     }
   ]
 }
