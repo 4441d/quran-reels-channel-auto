@@ -1,6 +1,6 @@
 {
-  "total_generated": 225,
-  "last_reciter_idx": 1,
+  "total_generated": 226,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2254,6 +2254,16 @@
       "duration": 54.6,
       "video_id": null,
       "date": "2026-11-30 01:52:22"
+    },
+    {
+      "surah": 21,
+      "surah_name": "الأنبياء",
+      "start_ayah": 100,
+      "end_ayah": 103,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 50.3,
+      "video_id": null,
+      "date": "2026-11-30 06:58:40"
     }
   ]
 }
