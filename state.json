@@ -1,6 +1,6 @@
 {
-  "total_generated": 228,
-  "last_reciter_idx": 4,
+  "total_generated": 229,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2284,6 +2284,16 @@
       "duration": 45.8,
       "video_id": null,
       "date": "2026-12-01 07:52:29"
+    },
+    {
+      "surah": 104,
+      "surah_name": "الهمزة",
+      "start_ayah": 7,
+      "end_ayah": 9,
+      "reciter": "مشاري العفاسي",
+      "duration": 40.7,
+      "video_id": null,
+      "date": "2026-12-01 16:20:52"
     }
   ]
 }
