@@ -1,6 +1,6 @@
 {
-  "total_generated": 227,
-  "last_reciter_idx": 3,
+  "total_generated": 228,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2274,6 +2274,16 @@
       "duration": 55.9,
       "video_id": null,
       "date": "2026-12-01 00:22:30"
+    },
+    {
+      "surah": 101,
+      "surah_name": "القارعة",
+      "start_ayah": 6,
+      "end_ayah": 11,
+      "reciter": "محمود خليل الحصري",
+      "duration": 45.8,
+      "video_id": null,
+      "date": "2026-12-01 07:52:29"
     }
   ]
 }
