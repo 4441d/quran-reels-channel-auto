@@ -1,6 +1,6 @@
 {
-  "total_generated": 230,
-  "last_reciter_idx": 6,
+  "total_generated": 231,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2304,6 +2304,16 @@
       "duration": 47.0,
       "video_id": null,
       "date": "2026-12-02 00:20:35"
+    },
+    {
+      "surah": 108,
+      "surah_name": "الكوثر",
+      "start_ayah": 2,
+      "end_ayah": 3,
+      "reciter": "سعود الشريم",
+      "duration": 12.4,
+      "video_id": null,
+      "date": "2026-12-02 09:22:56"
     }
   ]
 }
