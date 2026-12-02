@@ -1,6 +1,6 @@
 {
-  "total_generated": 231,
-  "last_reciter_idx": 7,
+  "total_generated": 232,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2314,6 +2314,16 @@
       "duration": 12.4,
       "video_id": null,
       "date": "2026-12-02 09:22:56"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 9,
+      "end_ayah": 19,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 42.4,
+      "video_id": null,
+      "date": "2026-12-02 14:33:15"
     }
   ]
 }
