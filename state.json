@@ -1,6 +1,6 @@
 {
-  "total_generated": 233,
-  "last_reciter_idx": 9,
+  "total_generated": 234,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2334,6 +2334,16 @@
       "duration": 56.2,
       "video_id": null,
       "date": "2026-12-02 21:47:55"
+    },
+    {
+      "surah": 58,
+      "surah_name": "المجادلة",
+      "start_ayah": 13,
+      "end_ayah": 15,
+      "reciter": "ياسر الدوسري",
+      "duration": 52.2,
+      "video_id": null,
+      "date": "2026-12-03 05:35:56"
     }
   ]
 }
