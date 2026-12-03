@@ -1,6 +1,6 @@
 {
-  "total_generated": 234,
-  "last_reciter_idx": 10,
+  "total_generated": 235,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2344,6 +2344,16 @@
       "duration": 52.2,
       "video_id": null,
       "date": "2026-12-03 05:35:56"
+    },
+    {
+      "surah": 106,
+      "surah_name": "قريش",
+      "start_ayah": 2,
+      "end_ayah": 4,
+      "reciter": "ناصر القطامي",
+      "duration": 23.0,
+      "video_id": null,
+      "date": "2026-12-03 13:50:33"
     }
   ]
 }
