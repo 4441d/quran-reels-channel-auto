@@ -1,6 +1,6 @@
 {
-  "total_generated": 241,
-  "last_reciter_idx": 3,
+  "total_generated": 242,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2414,6 +2414,16 @@
       "duration": 49.9,
       "video_id": null,
       "date": "2026-12-05 08:06:38"
+    },
+    {
+      "surah": 99,
+      "surah_name": "الزلزلة",
+      "start_ayah": 6,
+      "end_ayah": 8,
+      "reciter": "محمود خليل الحصري",
+      "duration": 40.3,
+      "video_id": null,
+      "date": "2026-12-05 14:43:50"
     }
   ]
 }
