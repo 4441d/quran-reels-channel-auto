@@ -1,6 +1,6 @@
 {
-  "total_generated": 242,
-  "last_reciter_idx": 4,
+  "total_generated": 243,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2424,6 +2424,16 @@
       "duration": 40.3,
       "video_id": null,
       "date": "2026-12-05 14:43:50"
+    },
+    {
+      "surah": 22,
+      "surah_name": "الحج",
+      "start_ayah": 76,
+      "end_ayah": 78,
+      "reciter": "مشاري العفاسي",
+      "duration": 91.5,
+      "video_id": null,
+      "date": "2026-12-05 19:34:51"
     }
   ]
 }
