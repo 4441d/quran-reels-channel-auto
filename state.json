@@ -1,6 +1,6 @@
 {
-  "total_generated": 240,
-  "last_reciter_idx": 2,
+  "total_generated": 241,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2404,6 +2404,16 @@
       "duration": 68.6,
       "video_id": null,
       "date": "2026-12-05 00:03:00"
+    },
+    {
+      "surah": 73,
+      "surah_name": "المزمل",
+      "start_ayah": 5,
+      "end_ayah": 8,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 49.9,
+      "video_id": null,
+      "date": "2026-12-05 08:06:38"
     }
   ]
 }
