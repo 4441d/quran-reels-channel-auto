@@ -1,6 +1,6 @@
 {
-  "total_generated": 244,
-  "last_reciter_idx": 6,
+  "total_generated": 245,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2444,6 +2444,16 @@
       "duration": 53.6,
       "video_id": null,
       "date": "2026-12-05 23:21:36"
+    },
+    {
+      "surah": 104,
+      "surah_name": "الهمزة",
+      "start_ayah": 3,
+      "end_ayah": 9,
+      "reciter": "سعود الشريم",
+      "duration": 31.8,
+      "video_id": null,
+      "date": "2026-12-06 07:52:21"
     }
   ]
 }
