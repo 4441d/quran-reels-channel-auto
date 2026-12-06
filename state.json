@@ -1,6 +1,6 @@
 {
-  "total_generated": 245,
-  "last_reciter_idx": 7,
+  "total_generated": 246,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2454,6 +2454,16 @@
       "duration": 31.8,
       "video_id": null,
       "date": "2026-12-06 07:52:21"
+    },
+    {
+      "surah": 16,
+      "surah_name": "النحل",
+      "start_ayah": 44,
+      "end_ayah": 48,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 57.8,
+      "video_id": null,
+      "date": "2026-12-06 14:45:12"
     }
   ]
 }
