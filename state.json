@@ -1,6 +1,6 @@
 {
-  "total_generated": 246,
-  "last_reciter_idx": 8,
+  "total_generated": 247,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2464,6 +2464,16 @@
       "duration": 57.8,
       "video_id": null,
       "date": "2026-12-06 14:45:12"
+    },
+    {
+      "surah": 97,
+      "surah_name": "القدر",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "سعد الغامدي",
+      "duration": 32.1,
+      "video_id": null,
+      "date": "2026-12-06 19:31:26"
     }
   ]
 }
