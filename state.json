@@ -1,6 +1,6 @@
 {
-  "total_generated": 249,
-  "last_reciter_idx": 11,
+  "total_generated": 250,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2494,6 +2494,16 @@
       "duration": 41.9,
       "video_id": null,
       "date": "2026-12-07 08:39:44"
+    },
+    {
+      "surah": 13,
+      "surah_name": "الرعد",
+      "start_ayah": 5,
+      "end_ayah": 6,
+      "reciter": "أحمد العجمي",
+      "duration": 58.2,
+      "video_id": null,
+      "date": "2026-12-07 17:33:54"
     }
   ]
 }
