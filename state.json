@@ -1,6 +1,6 @@
 {
-  "total_generated": 251,
-  "last_reciter_idx": 13,
+  "total_generated": 252,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2514,6 +2514,16 @@
       "duration": 54.9,
       "video_id": null,
       "date": "2026-12-08 00:49:59"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 9,
+      "end_ayah": 19,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 47.2,
+      "video_id": null,
+      "date": "2026-12-08 05:47:01"
     }
   ]
 }
