@@ -1,6 +1,6 @@
 {
-  "total_generated": 253,
-  "last_reciter_idx": 1,
+  "total_generated": 254,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2534,6 +2534,16 @@
       "duration": 57.6,
       "video_id": null,
       "date": "2026-12-08 11:06:41"
+    },
+    {
+      "surah": 33,
+      "surah_name": "الأحزاب",
+      "start_ayah": 54,
+      "end_ayah": 55,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 70.5,
+      "video_id": null,
+      "date": "2026-12-08 17:13:20"
     }
   ]
 }
