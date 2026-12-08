@@ -1,6 +1,6 @@
 {
-  "total_generated": 252,
-  "last_reciter_idx": 0,
+  "total_generated": 253,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2524,6 +2524,16 @@
       "duration": 47.2,
       "video_id": null,
       "date": "2026-12-08 05:47:01"
+    },
+    {
+      "surah": 84,
+      "surah_name": "الانشقاق",
+      "start_ayah": 3,
+      "end_ayah": 8,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 57.6,
+      "video_id": null,
+      "date": "2026-12-08 11:06:41"
     }
   ]
 }
