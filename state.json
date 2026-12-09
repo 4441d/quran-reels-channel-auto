@@ -1,6 +1,6 @@
 {
-  "total_generated": 257,
-  "last_reciter_idx": 5,
+  "total_generated": 258,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2574,6 +2574,16 @@
       "duration": 77.2,
       "video_id": null,
       "date": "2026-12-09 11:46:57"
+    },
+    {
+      "surah": 68,
+      "surah_name": "القلم",
+      "start_ayah": 48,
+      "end_ayah": 52,
+      "reciter": "ماهر المعيقلي",
+      "duration": 46.9,
+      "video_id": null,
+      "date": "2026-12-09 19:25:06"
     }
   ]
 }
