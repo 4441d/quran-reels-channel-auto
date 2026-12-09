@@ -1,6 +1,6 @@
 {
-  "total_generated": 256,
-  "last_reciter_idx": 4,
+  "total_generated": 257,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2564,6 +2564,16 @@
       "duration": 56.4,
       "video_id": null,
       "date": "2026-12-09 02:50:10"
+    },
+    {
+      "surah": 46,
+      "surah_name": "الأحقاف",
+      "start_ayah": 25,
+      "end_ayah": 26,
+      "reciter": "مشاري العفاسي",
+      "duration": 77.2,
+      "video_id": null,
+      "date": "2026-12-09 11:46:57"
     }
   ]
 }
