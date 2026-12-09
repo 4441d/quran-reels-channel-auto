@@ -1,6 +1,6 @@
 {
-  "total_generated": 255,
-  "last_reciter_idx": 3,
+  "total_generated": 256,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2554,6 +2554,16 @@
       "duration": 36.2,
       "video_id": null,
       "date": "2026-12-08 22:39:21"
+    },
+    {
+      "surah": 27,
+      "surah_name": "النمل",
+      "start_ayah": 7,
+      "end_ayah": 8,
+      "reciter": "محمود خليل الحصري",
+      "duration": 56.4,
+      "video_id": null,
+      "date": "2026-12-09 02:50:10"
     }
   ]
 }
