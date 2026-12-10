@@ -1,6 +1,6 @@
 {
-  "total_generated": 259,
-  "last_reciter_idx": 7,
+  "total_generated": 260,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2594,6 +2594,16 @@
       "duration": 58.5,
       "video_id": null,
       "date": "2026-12-10 01:46:59"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 15,
+      "end_ayah": 29,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 59.5,
+      "video_id": null,
+      "date": "2026-12-10 07:02:37"
     }
   ]
 }
