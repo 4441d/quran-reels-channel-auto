@@ -1,6 +1,6 @@
 {
-  "total_generated": 260,
-  "last_reciter_idx": 8,
+  "total_generated": 261,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2604,6 +2604,16 @@
       "duration": 59.5,
       "video_id": null,
       "date": "2026-12-10 07:02:37"
+    },
+    {
+      "surah": 74,
+      "surah_name": "المدثر",
+      "start_ayah": 47,
+      "end_ayah": 56,
+      "reciter": "سعد الغامدي",
+      "duration": 58.6,
+      "video_id": null,
+      "date": "2026-12-10 14:40:13"
     }
   ]
 }
