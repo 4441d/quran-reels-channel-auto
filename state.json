@@ -1,6 +1,6 @@
 {
-  "total_generated": 264,
-  "last_reciter_idx": 12,
+  "total_generated": 265,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2644,6 +2644,16 @@
       "duration": 49.7,
       "video_id": null,
       "date": "2026-12-11 08:39:04"
+    },
+    {
+      "surah": 44,
+      "surah_name": "الدخان",
+      "start_ayah": 44,
+      "end_ayah": 53,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 58.3,
+      "video_id": null,
+      "date": "2026-12-11 15:31:06"
     }
   ]
 }
