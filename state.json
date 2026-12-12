@@ -1,6 +1,6 @@
 {
-  "total_generated": 267,
-  "last_reciter_idx": 1,
+  "total_generated": 268,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2674,6 +2674,16 @@
       "duration": 59.9,
       "video_id": null,
       "date": "2026-12-12 04:34:33"
+    },
+    {
+      "surah": 45,
+      "surah_name": "الجاثية",
+      "start_ayah": 27,
+      "end_ayah": 30,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 57.1,
+      "video_id": null,
+      "date": "2026-12-12 08:55:57"
     }
   ]
 }
