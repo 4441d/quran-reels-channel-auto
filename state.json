@@ -1,6 +1,6 @@
 {
-  "total_generated": 268,
-  "last_reciter_idx": 2,
+  "total_generated": 269,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2684,6 +2684,16 @@
       "duration": 57.1,
       "video_id": null,
       "date": "2026-12-12 08:55:57"
+    },
+    {
+      "surah": 77,
+      "surah_name": "المرسلات",
+      "start_ayah": 40,
+      "end_ayah": 45,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 52.9,
+      "video_id": null,
+      "date": "2026-12-12 14:59:29"
     }
   ]
 }
