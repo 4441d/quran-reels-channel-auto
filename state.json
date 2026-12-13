@@ -1,6 +1,6 @@
 {
-  "total_generated": 272,
-  "last_reciter_idx": 6,
+  "total_generated": 273,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2724,6 +2724,16 @@
       "duration": 53.5,
       "video_id": null,
       "date": "2026-12-13 06:58:11"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 28,
+      "end_ayah": 36,
+      "reciter": "سعود الشريم",
+      "duration": 45.8,
+      "video_id": null,
+      "date": "2026-12-13 13:41:28"
     }
   ]
 }
