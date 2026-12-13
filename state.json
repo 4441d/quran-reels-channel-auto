@@ -1,6 +1,6 @@
 {
-  "total_generated": 273,
-  "last_reciter_idx": 7,
+  "total_generated": 274,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2734,6 +2734,16 @@
       "duration": 45.8,
       "video_id": null,
       "date": "2026-12-13 13:41:28"
+    },
+    {
+      "surah": 72,
+      "surah_name": "الجن",
+      "start_ayah": 8,
+      "end_ayah": 12,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 53.8,
+      "video_id": null,
+      "date": "2026-12-13 20:21:33"
     }
   ]
 }
