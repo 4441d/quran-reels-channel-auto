@@ -1,6 +1,6 @@
 {
-  "total_generated": 277,
-  "last_reciter_idx": 11,
+  "total_generated": 278,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2774,6 +2774,16 @@
       "duration": 60.6,
       "video_id": null,
       "date": "2026-12-14 14:37:54"
+    },
+    {
+      "surah": 86,
+      "surah_name": "الطارق",
+      "start_ayah": 8,
+      "end_ayah": 17,
+      "reciter": "أحمد العجمي",
+      "duration": 41.5,
+      "video_id": null,
+      "date": "2026-12-14 23:20:37"
     }
   ]
 }
