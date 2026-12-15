@@ -1,6 +1,6 @@
 {
-  "total_generated": 278,
-  "last_reciter_idx": 12,
+  "total_generated": 279,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2784,6 +2784,16 @@
       "duration": 41.5,
       "video_id": null,
       "date": "2026-12-14 23:20:37"
+    },
+    {
+      "surah": 101,
+      "surah_name": "القارعة",
+      "start_ayah": 7,
+      "end_ayah": 11,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 38.9,
+      "video_id": null,
+      "date": "2026-12-15 08:56:55"
     }
   ]
 }
