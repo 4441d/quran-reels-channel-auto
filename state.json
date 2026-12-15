@@ -1,6 +1,6 @@
 {
-  "total_generated": 279,
-  "last_reciter_idx": 13,
+  "total_generated": 280,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2794,6 +2794,16 @@
       "duration": 38.9,
       "video_id": null,
       "date": "2026-12-15 08:56:55"
+    },
+    {
+      "surah": 97,
+      "surah_name": "القدر",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 35.0,
+      "video_id": null,
+      "date": "2026-12-15 13:23:33"
     }
   ]
 }
