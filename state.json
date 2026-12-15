@@ -1,6 +1,6 @@
 {
-  "total_generated": 280,
-  "last_reciter_idx": 0,
+  "total_generated": 281,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2804,6 +2804,16 @@
       "duration": 35.0,
       "video_id": null,
       "date": "2026-12-15 13:23:33"
+    },
+    {
+      "surah": 89,
+      "surah_name": "الفجر",
+      "start_ayah": 18,
+      "end_ayah": 22,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 59.3,
+      "video_id": null,
+      "date": "2026-12-15 19:45:27"
     }
   ]
 }
