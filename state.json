@@ -1,6 +1,6 @@
 {
-  "total_generated": 285,
-  "last_reciter_idx": 5,
+  "total_generated": 286,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2854,6 +2854,16 @@
       "duration": 37.9,
       "video_id": null,
       "date": "2026-12-16 11:52:09"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 24,
+      "end_ayah": 35,
+      "reciter": "ماهر المعيقلي",
+      "duration": 58.2,
+      "video_id": null,
+      "date": "2026-12-16 16:21:11"
     }
   ]
 }
