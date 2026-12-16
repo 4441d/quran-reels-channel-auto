@@ -1,6 +1,6 @@
 {
-  "total_generated": 286,
-  "last_reciter_idx": 6,
+  "total_generated": 287,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2864,6 +2864,16 @@
       "duration": 58.2,
       "video_id": null,
       "date": "2026-12-16 16:21:11"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 11,
+      "end_ayah": 25,
+      "reciter": "سعود الشريم",
+      "duration": 60.7,
+      "video_id": null,
+      "date": "2026-12-16 20:29:31"
     }
   ]
 }
