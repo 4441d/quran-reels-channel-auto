@@ -1,6 +1,6 @@
 {
-  "total_generated": 287,
-  "last_reciter_idx": 7,
+  "total_generated": 288,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2874,6 +2874,16 @@
       "duration": 60.7,
       "video_id": null,
       "date": "2026-12-16 20:29:31"
+    },
+    {
+      "surah": 49,
+      "surah_name": "الحجرات",
+      "start_ayah": 9,
+      "end_ayah": 10,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 53.0,
+      "video_id": null,
+      "date": "2026-12-16 23:33:07"
     }
   ]
 }
