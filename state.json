@@ -1,6 +1,6 @@
 {
-  "total_generated": 292,
-  "last_reciter_idx": 12,
+  "total_generated": 293,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2924,6 +2924,16 @@
       "duration": 53.2,
       "video_id": null,
       "date": "2026-12-17 21:23:52"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 10,
+      "end_ayah": 21,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 54.4,
+      "video_id": null,
+      "date": "2026-12-18 05:43:49"
     }
   ]
 }
