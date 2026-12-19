@@ -1,6 +1,6 @@
 {
-  "total_generated": 296,
-  "last_reciter_idx": 2,
+  "total_generated": 297,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -2964,6 +2964,16 @@
       "duration": 38.8,
       "video_id": null,
       "date": "2026-12-18 21:16:29"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 29,
+      "end_ayah": 34,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 56.7,
+      "video_id": null,
+      "date": "2026-12-19 05:32:00"
     }
   ]
 }
