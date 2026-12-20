@@ -1,6 +1,6 @@
 {
-  "total_generated": 302,
-  "last_reciter_idx": 8,
+  "total_generated": 303,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3024,6 +3024,16 @@
       "duration": 54.7,
       "video_id": null,
       "date": "2026-12-20 11:10:42"
+    },
+    {
+      "surah": 107,
+      "surah_name": "الماعون",
+      "start_ayah": 3,
+      "end_ayah": 7,
+      "reciter": "سعد الغامدي",
+      "duration": 35.2,
+      "video_id": null,
+      "date": "2026-12-20 16:21:29"
     }
   ]
 }
