@@ -1,6 +1,6 @@
 {
-  "total_generated": 301,
-  "last_reciter_idx": 7,
+  "total_generated": 302,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3014,6 +3014,16 @@
       "duration": 55.5,
       "video_id": null,
       "date": "2026-12-20 05:23:07"
+    },
+    {
+      "surah": 37,
+      "surah_name": "الصافات",
+      "start_ayah": 64,
+      "end_ayah": 73,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 54.7,
+      "video_id": null,
+      "date": "2026-12-20 11:10:42"
     }
   ]
 }
