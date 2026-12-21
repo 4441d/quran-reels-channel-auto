@@ -1,6 +1,6 @@
 {
-  "total_generated": 307,
-  "last_reciter_idx": 13,
+  "total_generated": 308,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3074,6 +3074,16 @@
       "duration": 42.2,
       "video_id": null,
       "date": "2026-12-21 20:28:05"
+    },
+    {
+      "surah": 114,
+      "surah_name": "الناس",
+      "start_ayah": 2,
+      "end_ayah": 6,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 28.3,
+      "video_id": null,
+      "date": "2026-12-21 23:42:20"
     }
   ]
 }
