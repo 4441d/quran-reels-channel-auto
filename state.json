@@ -1,6 +1,6 @@
 {
-  "total_generated": 306,
-  "last_reciter_idx": 12,
+  "total_generated": 307,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3064,6 +3064,16 @@
       "duration": 51.8,
       "video_id": null,
       "date": "2026-12-21 13:31:51"
+    },
+    {
+      "surah": 76,
+      "surah_name": "الإنسان",
+      "start_ayah": 28,
+      "end_ayah": 31,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 42.2,
+      "video_id": null,
+      "date": "2026-12-21 20:28:05"
     }
   ]
 }
