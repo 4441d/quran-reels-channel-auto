@@ -1,6 +1,6 @@
 {
-  "total_generated": 310,
-  "last_reciter_idx": 2,
+  "total_generated": 311,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3104,6 +3104,16 @@
       "duration": 58.0,
       "video_id": null,
       "date": "2026-12-22 13:03:16"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 1,
+      "end_ayah": 7,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 60.6,
+      "video_id": null,
+      "date": "2026-12-22 18:17:26"
     }
   ]
 }
