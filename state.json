@@ -1,6 +1,6 @@
 {
-  "total_generated": 314,
-  "last_reciter_idx": 6,
+  "total_generated": 315,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3144,6 +3144,16 @@
       "duration": 40.1,
       "video_id": null,
       "date": "2026-12-23 12:41:16"
+    },
+    {
+      "surah": 95,
+      "surah_name": "التين",
+      "start_ayah": 2,
+      "end_ayah": 8,
+      "reciter": "سعود الشريم",
+      "duration": 32.2,
+      "video_id": null,
+      "date": "2026-12-23 18:12:30"
     }
   ]
 }
