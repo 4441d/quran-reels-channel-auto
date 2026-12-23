@@ -1,6 +1,6 @@
 {
-  "total_generated": 312,
-  "last_reciter_idx": 4,
+  "total_generated": 313,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3124,6 +3124,16 @@
       "duration": 21.0,
       "video_id": null,
       "date": "2026-12-22 22:11:07"
+    },
+    {
+      "surah": 32,
+      "surah_name": "السجدة",
+      "start_ayah": 16,
+      "end_ayah": 19,
+      "reciter": "مشاري العفاسي",
+      "duration": 61.1,
+      "video_id": null,
+      "date": "2026-12-23 06:21:10"
     }
   ]
 }
