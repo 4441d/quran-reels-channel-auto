@@ -1,6 +1,6 @@
 {
-  "total_generated": 318,
-  "last_reciter_idx": 10,
+  "total_generated": 319,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3184,6 +3184,16 @@
       "duration": 60.9,
       "video_id": null,
       "date": "2026-12-24 12:52:32"
+    },
+    {
+      "surah": 8,
+      "surah_name": "الأنفال",
+      "start_ayah": 23,
+      "end_ayah": 25,
+      "reciter": "ناصر القطامي",
+      "duration": 50.1,
+      "video_id": null,
+      "date": "2026-12-24 17:57:58"
     }
   ]
 }
