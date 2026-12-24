@@ -1,6 +1,6 @@
 {
-  "total_generated": 317,
-  "last_reciter_idx": 9,
+  "total_generated": 318,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3174,6 +3174,16 @@
       "duration": 61.0,
       "video_id": null,
       "date": "2026-12-24 06:31:19"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 1,
+      "end_ayah": 15,
+      "reciter": "ياسر الدوسري",
+      "duration": 60.9,
+      "video_id": null,
+      "date": "2026-12-24 12:52:32"
     }
   ]
 }
