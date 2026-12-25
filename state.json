@@ -1,6 +1,6 @@
 {
-  "total_generated": 322,
-  "last_reciter_idx": 0,
+  "total_generated": 323,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3224,6 +3224,16 @@
       "duration": 36.6,
       "video_id": null,
       "date": "2026-12-25 12:36:41"
+    },
+    {
+      "surah": 55,
+      "surah_name": "الرحمن",
+      "start_ayah": 47,
+      "end_ayah": 51,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 55.6,
+      "video_id": null,
+      "date": "2026-12-25 17:59:12"
     }
   ]
 }
