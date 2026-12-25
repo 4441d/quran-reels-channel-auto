@@ -1,6 +1,6 @@
 {
-  "total_generated": 321,
-  "last_reciter_idx": 13,
+  "total_generated": 322,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3214,6 +3214,16 @@
       "duration": 35.1,
       "video_id": null,
       "date": "2026-12-25 06:32:17"
+    },
+    {
+      "surah": 102,
+      "surah_name": "التكاثر",
+      "start_ayah": 6,
+      "end_ayah": 8,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 36.6,
+      "video_id": null,
+      "date": "2026-12-25 12:36:41"
     }
   ]
 }
