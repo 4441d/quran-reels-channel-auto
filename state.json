@@ -1,6 +1,6 @@
 {
-  "total_generated": 320,
-  "last_reciter_idx": 12,
+  "total_generated": 321,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3204,6 +3204,16 @@
       "duration": 15.4,
       "video_id": null,
       "date": "2026-12-24 22:03:20"
+    },
+    {
+      "surah": 104,
+      "surah_name": "الهمزة",
+      "start_ayah": 1,
+      "end_ayah": 9,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 35.1,
+      "video_id": null,
+      "date": "2026-12-25 06:32:17"
     }
   ]
 }
