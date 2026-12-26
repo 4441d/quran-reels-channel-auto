@@ -1,6 +1,6 @@
 {
-  "total_generated": 327,
-  "last_reciter_idx": 5,
+  "total_generated": 328,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3274,6 +3274,16 @@
       "duration": 47.3,
       "video_id": null,
       "date": "2026-12-26 17:02:03"
+    },
+    {
+      "surah": 10,
+      "surah_name": "يونس",
+      "start_ayah": 58,
+      "end_ayah": 60,
+      "reciter": "ماهر المعيقلي",
+      "duration": 44.7,
+      "video_id": null,
+      "date": "2026-12-26 21:02:51"
     }
   ]
 }
