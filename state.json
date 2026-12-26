@@ -1,6 +1,6 @@
 {
-  "total_generated": 324,
-  "last_reciter_idx": 2,
+  "total_generated": 325,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3244,6 +3244,16 @@
       "duration": 56.6,
       "video_id": null,
       "date": "2026-12-25 22:02:14"
+    },
+    {
+      "surah": 88,
+      "surah_name": "الغاشية",
+      "start_ayah": 17,
+      "end_ayah": 23,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 55.0,
+      "video_id": null,
+      "date": "2026-12-26 06:21:04"
     }
   ]
 }
