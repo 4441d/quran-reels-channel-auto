@@ -1,6 +1,6 @@
 {
-  "total_generated": 326,
-  "last_reciter_idx": 4,
+  "total_generated": 327,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3264,6 +3264,16 @@
       "duration": 41.4,
       "video_id": null,
       "date": "2026-12-26 11:58:52"
+    },
+    {
+      "surah": 78,
+      "surah_name": "النبأ",
+      "start_ayah": 31,
+      "end_ayah": 37,
+      "reciter": "مشاري العفاسي",
+      "duration": 47.3,
+      "video_id": null,
+      "date": "2026-12-26 17:02:03"
     }
   ]
 }
