@@ -1,6 +1,6 @@
 {
-  "total_generated": 328,
-  "last_reciter_idx": 6,
+  "total_generated": 329,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3284,6 +3284,16 @@
       "duration": 44.7,
       "video_id": null,
       "date": "2026-12-26 21:02:51"
+    },
+    {
+      "surah": 54,
+      "surah_name": "القمر",
+      "start_ayah": 12,
+      "end_ayah": 23,
+      "reciter": "سعود الشريم",
+      "duration": 60.8,
+      "video_id": null,
+      "date": "2026-12-27 06:05:46"
     }
   ]
 }
