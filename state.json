@@ -1,6 +1,6 @@
 {
-  "total_generated": 329,
-  "last_reciter_idx": 7,
+  "total_generated": 330,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3294,6 +3294,16 @@
       "duration": 60.8,
       "video_id": null,
       "date": "2026-12-27 06:05:46"
+    },
+    {
+      "surah": 76,
+      "surah_name": "الإنسان",
+      "start_ayah": 10,
+      "end_ayah": 18,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 59.3,
+      "video_id": null,
+      "date": "2026-12-27 12:06:43"
     }
   ]
 }
