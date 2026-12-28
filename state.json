@@ -1,6 +1,6 @@
 {
-  "total_generated": 334,
-  "last_reciter_idx": 12,
+  "total_generated": 335,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3344,6 +3344,16 @@
       "duration": 31.5,
       "video_id": null,
       "date": "2026-12-28 14:50:57"
+    },
+    {
+      "surah": 100,
+      "surah_name": "العاديات",
+      "start_ayah": 6,
+      "end_ayah": 11,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 40.8,
+      "video_id": null,
+      "date": "2026-12-28 21:55:42"
     }
   ]
 }
