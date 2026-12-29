@@ -1,6 +1,6 @@
 {
-  "total_generated": 336,
-  "last_reciter_idx": 0,
+  "total_generated": 337,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3364,6 +3364,16 @@
       "duration": 41.8,
       "video_id": null,
       "date": "2026-12-29 01:12:36"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 10,
+      "end_ayah": 17,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 59.1,
+      "video_id": null,
+      "date": "2026-12-29 07:31:26"
     }
   ]
 }
