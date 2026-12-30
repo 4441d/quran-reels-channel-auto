@@ -1,6 +1,6 @@
 {
-  "total_generated": 343,
-  "last_reciter_idx": 7,
+  "total_generated": 344,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3434,6 +3434,16 @@
       "duration": 57.1,
       "video_id": null,
       "date": "2026-12-30 18:46:29"
+    },
+    {
+      "surah": 35,
+      "surah_name": "فاطر",
+      "start_ayah": 15,
+      "end_ayah": 21,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 57.4,
+      "video_id": null,
+      "date": "2026-12-30 22:55:12"
     }
   ]
 }
