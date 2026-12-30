@@ -1,6 +1,6 @@
 {
-  "total_generated": 340,
-  "last_reciter_idx": 4,
+  "total_generated": 341,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3404,6 +3404,16 @@
       "duration": 65.0,
       "video_id": null,
       "date": "2026-12-29 22:51:07"
+    },
+    {
+      "surah": 111,
+      "surah_name": "المسد",
+      "start_ayah": 1,
+      "end_ayah": 5,
+      "reciter": "مشاري العفاسي",
+      "duration": 30.9,
+      "video_id": null,
+      "date": "2026-12-30 06:54:02"
     }
   ]
 }
