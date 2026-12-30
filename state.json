@@ -1,6 +1,6 @@
 {
-  "total_generated": 341,
-  "last_reciter_idx": 5,
+  "total_generated": 342,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3414,6 +3414,16 @@
       "duration": 30.9,
       "video_id": null,
       "date": "2026-12-30 06:54:02"
+    },
+    {
+      "surah": 93,
+      "surah_name": "الضحى",
+      "start_ayah": 5,
+      "end_ayah": 11,
+      "reciter": "ماهر المعيقلي",
+      "duration": 40.1,
+      "video_id": null,
+      "date": "2026-12-30 13:10:32"
     }
   ]
 }
