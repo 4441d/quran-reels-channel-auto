@@ -1,6 +1,6 @@
 {
-  "total_generated": 344,
-  "last_reciter_idx": 8,
+  "total_generated": 345,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3444,6 +3444,16 @@
       "duration": 57.4,
       "video_id": null,
       "date": "2026-12-30 22:55:12"
+    },
+    {
+      "surah": 101,
+      "surah_name": "القارعة",
+      "start_ayah": 3,
+      "end_ayah": 11,
+      "reciter": "سعد الغامدي",
+      "duration": 41.7,
+      "video_id": null,
+      "date": "2026-12-31 06:55:23"
     }
   ]
 }
