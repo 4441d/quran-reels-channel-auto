@@ -1,6 +1,6 @@
 {
-  "total_generated": 346,
-  "last_reciter_idx": 10,
+  "total_generated": 347,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3464,6 +3464,16 @@
       "duration": 59.8,
       "video_id": null,
       "date": "2026-12-31 13:30:48"
+    },
+    {
+      "surah": 14,
+      "surah_name": "إبراهيم",
+      "start_ayah": 50,
+      "end_ayah": 52,
+      "reciter": "ناصر القطامي",
+      "duration": 71.2,
+      "video_id": null,
+      "date": "2026-12-31 19:04:30"
     }
   ]
 }
