@@ -1,6 +1,6 @@
 {
-  "total_generated": 349,
-  "last_reciter_idx": 13,
+  "total_generated": 350,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3494,6 +3494,16 @@
       "duration": 56.0,
       "video_id": null,
       "date": "2027-01-01 07:20:57"
+    },
+    {
+      "surah": 32,
+      "surah_name": "السجدة",
+      "start_ayah": 2,
+      "end_ayah": 4,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 52.5,
+      "video_id": null,
+      "date": "2027-01-01 13:59:10"
     }
   ]
 }
