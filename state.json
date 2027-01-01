@@ -1,6 +1,6 @@
 {
-  "total_generated": 350,
-  "last_reciter_idx": 0,
+  "total_generated": 351,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3504,6 +3504,16 @@
       "duration": 52.5,
       "video_id": null,
       "date": "2027-01-01 13:59:10"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 12,
+      "end_ayah": 14,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 47.6,
+      "video_id": null,
+      "date": "2027-01-01 19:01:53"
     }
   ]
 }
