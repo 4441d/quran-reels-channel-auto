@@ -1,6 +1,6 @@
 {
-  "total_generated": 353,
-  "last_reciter_idx": 3,
+  "total_generated": 354,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "last_generated": null,
@@ -3534,6 +3534,16 @@
       "duration": 60.3,
       "video_id": null,
       "date": "2027-01-02 06:52:20"
+    },
+    {
+      "surah": 104,
+      "surah_name": "الهمزة",
+      "start_ayah": 6,
+      "end_ayah": 9,
+      "reciter": "محمود خليل الحصري",
+      "duration": 38.6,
+      "video_id": null,
+      "date": "2027-01-02 12:38:34"
     }
   ]
 }
